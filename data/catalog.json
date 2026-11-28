@@ -1,0 +1,165 @@
+{
+  "checked": "2026-11-26",
+  "regions": [
+    {
+      "id": "capital",
+      "name": {
+        "zh": "首都地区",
+        "en": "Capital region"
+      },
+      "url": "https://visitreykjavik.is/"
+    },
+    {
+      "id": "reykjanes",
+      "name": {
+        "zh": "雷克雅内斯",
+        "en": "Reykjanes"
+      },
+      "url": "https://www.visitreykjanes.is/en"
+    },
+    {
+      "id": "south",
+      "name": {
+        "zh": "南部及东南海岸",
+        "en": "South and southeast"
+      },
+      "url": "https://www.south.is/en"
+    },
+    {
+      "id": "west",
+      "name": {
+        "zh": "西部",
+        "en": "West Iceland"
+      },
+      "url": "https://www.west.is/en"
+    },
+    {
+      "id": "westfjords",
+      "name": {
+        "zh": "西峡湾",
+        "en": "Westfjords"
+      },
+      "url": "https://www.westfjords.is/en"
+    },
+    {
+      "id": "north",
+      "name": {
+        "zh": "北部",
+        "en": "North Iceland"
+      },
+      "url": "https://www.northiceland.is/en"
+    },
+    {
+      "id": "east",
+      "name": {
+        "zh": "东部",
+        "en": "East Iceland"
+      },
+      "url": "https://www.east.is/en"
+    },
+    {
+      "id": "highlands",
+      "name": {
+        "zh": "中央高地",
+        "en": "Central Highlands"
+      },
+      "url": "https://www.visiticeland.com/things-to-do/highlands/"
+    }
+  ],
+  "seasonLabels": {
+    "spring": {
+      "zh": "春季（3–5 月）",
+      "en": "Spring (Mar–May)"
+    },
+    "summer": {
+      "zh": "夏季（6–8 月）",
+      "en": "Summer (Jun–Aug)"
+    },
+    "autumn": {
+      "zh": "秋季（9–11 月）",
+      "en": "Autumn (Sep–Nov)"
+    },
+    "winter": {
+      "zh": "冬季（12–2 月）",
+      "en": "Winter (Dec–Feb)"
+    }
+  },
+  "statusLabels": {
+    "usual": {
+      "zh": "常规可访",
+      "en": "Generally visitable"
+    },
+    "conditional": {
+      "zh": "须看月份或条件",
+      "en": "Depends on dates or conditions"
+    },
+    "guided": {
+      "zh": "须跟向导",
+      "en": "Guide required"
+    },
+    "closed": {
+      "zh": "常规游览不适用",
+      "en": "Outside normal access"
+    },
+    "unknown": {
+      "zh": "该季资料待核",
+      "en": "Season unverified"
+    }
+  },
+  "sources": [
+    {
+      "title": "Visit Iceland · Regions",
+      "url": "https://www.visiticeland.com/the-regions/",
+      "kind": "official",
+      "checked": "2026-11-26"
+    },
+    {
+      "title": "Capital region",
+      "url": "https://visitreykjavik.is/",
+      "kind": "official",
+      "checked": "2026-11-26"
+    },
+    {
+      "title": "Reykjanes",
+      "url": "https://www.visitreykjanes.is/en",
+      "kind": "official",
+      "checked": "2026-11-26"
+    },
+    {
+      "title": "South and southeast",
+      "url": "https://www.south.is/en",
+      "kind": "official",
+      "checked": "2026-11-26"
+    },
+    {
+      "title": "West Iceland",
+      "url": "https://www.west.is/en",
+      "kind": "official",
+      "checked": "2026-11-26"
+    },
+    {
+      "title": "Westfjords",
+      "url": "https://www.westfjords.is/en",
+      "kind": "official",
+      "checked": "2026-11-26"
+    },
+    {
+      "title": "North Iceland",
+      "url": "https://www.northiceland.is/en",
+      "kind": "official",
+      "checked": "2026-11-26"
+    },
+    {
+      "title": "East Iceland",
+      "url": "https://www.east.is/en",
+      "kind": "official",
+      "checked": "2026-11-26"
+    },
+    {
+      "title": "Central Highlands",
+      "url": "https://www.visiticeland.com/things-to-do/highlands/",
+      "kind": "official",
+      "checked": "2026-11-26"
+    }
+  ]
+}

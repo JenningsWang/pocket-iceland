@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="zh-CN" class="ex-public">
+<head>
+  <meta charset="utf-8">
+  <meta name="referrer" content="no-referrer">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#f9faf5">
+  <meta name="description" content="浏览全岛旅行地图，按季节查询地点，探索雷克雅未克步行路线。Explore Iceland on a map, find places by season and walk Reykjavík.">
+  <title>掌上冰岛计划</title>
+  <!-- public-styles -->
+  <style>
+    :root {--font:Inter,"PingFang SC","Microsoft YaHei",system-ui,sans-serif}
+    body {margin:0;background:#fafbf6;color:#183c3b;font:15px/1.5 var(--font)}
+    .pm-nav-end {display:flex;align-items:center;gap:6px}
+    .ex-public #explore-dialog [data-aa-open] {background:#e8f2ed;border-color:#b1c7bc;color:#204c45}
+  </style>
+</head>
+<body>
+  <main id="explore-dialog" aria-labelledby="explore-title">
+    <div class="ex-shell">
+      <header class="ex-top pm-top">
+        <a class="pm-brand" href="#map" aria-label="掌上冰岛计划首页" data-en-aria-label="Pocket Iceland home">
+          <!-- pocket-icon -->
+          <span data-en="Pocket Iceland">掌上冰岛计划</span>
+        </a>
+        <nav class="pm-nav" aria-label="浏览地图集" data-en-aria-label="Explore Iceland">
+          <a href="#map" data-ex-mode="map" data-en="Island map">全岛地图</a>
+          <a href="#atlas" data-ex-mode="atlas" data-pm-query data-en="Find places">查询点位</a>
+          <a href="#walks" data-ex-mode="walks" data-en="Reykjavík walks">雷市漫步</a>
+        </nav>
+        <div class="pm-nav-end">
+          <button type="button" data-aa-open aria-haspopup="dialog" data-en="Split expenses">AA 账本</button>
+          <button type="button" data-ex-lang lang="en" data-en="中文" aria-label="Switch to English" data-en-aria-label="切换为中文">English</button>
+        </div>
+      </header>
+      <div id="explore-body" tabindex="-1"></div>
+      <div id="explore-feedback" role="status" aria-live="polite"></div>
+    </div>
+  </main>
+  <dialog id="pocket-credits" aria-labelledby="credits-heading">
+    <form method="dialog"><button autofocus data-en="Close">关闭</button></form>
+    <h2 id="credits-heading" data-en="Sources and licenses">来源与许可</h2>
+    <p>© 2026 Pocket Iceland contributors · <a href="https://creativecommons.org/licenses/by/4.0/" data-en="Original guide text · CC BY 4.0">原创指南文字 · CC BY 4.0</a></p>
+    <ul>
+      <li><span data-en="Map engine and coastline">地图引擎与海岸线</span> · <a href="https://leafletjs.com/">Leaflet</a> · <a href="https://www.naturalearthdata.com/about/terms-of-use/">Natural Earth</a></li>
+      <li><span data-en="Roads">道路</span> · <a href="https://www.vegagerdin.is/">Vegagerðin · Vegir · 2026-10-26</a> · <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a></li>
+      <li><span data-en="Tourist Board survey">旅游局调查</span> · <a href="https://www.ferdamalastofa.is/is/gogn/landupplysingar-kortagogn/ahugaverdir-vidkomustadir">Byggt á gögnum frá Ferðamálastofu.</a></li>
+      <li><span data-en="Citywalk locations">漫步站点定位</span> · <a href="https://www.openstreetmap.org/copyright">© OpenStreetMap contributors</a> · © Reykjavíkurborg – LUKR · Wikimedia Commons</li>
+      <li><span data-en="Forecasts">天气预报</span> · <a href="https://en.vedur.is/about-imo/the-web/conditions/">Veðurstofa Íslands</a></li>
+    </ul>
+    <details><summary data-en="Full source notices and software licenses">完整来源、处理说明和软件许可</summary><pre><!-- license-notices --></pre></details>
+  </dialog>
+  <noscript><p>请启用 JavaScript 查看离线地图集。<br>Enable JavaScript to open the offline atlas.</p></noscript>
+  <script>
+    (() => {
+      const key = 'pocket-iceland-language';
+      let preferred = 'zh';
+      try { preferred = localStorage.getItem(key) || preferred; } catch {}
+      const requested = new URLSearchParams(location.search).get('lang');
+      const lang = ['zh', 'en'].includes(requested) ? requested : preferred === 'en' ? 'en' : 'zh';
+      window.ICELAND_LANG = lang;
+      document.documentElement.lang = lang === 'en' ? 'en' : 'zh-CN';
+      document.documentElement.dataset.language = lang;
+      if (requested === lang) {
+        try { localStorage.setItem(key, lang); } catch {}
+      }
+      if (lang === 'en') {
+        document.title = 'Pocket Iceland';
+        for (const el of document.querySelectorAll('[data-en]')) el.textContent = el.dataset.en;
+        for (const el of document.querySelectorAll('[data-en-aria-label]')) el.setAttribute('aria-label', el.dataset.enAriaLabel);
+        document.querySelector('[data-ex-lang]').lang = 'zh-CN';
+      }
+    })();
+  </script>
+  <!-- public-runtime -->
+</body>
+</html>
