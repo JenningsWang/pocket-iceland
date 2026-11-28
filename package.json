@@ -1,0 +1,16 @@
+{
+  "name": "pocket-iceland",
+  "version": "0.1.0",
+  "private": true,
+  "description": "掌上冰岛计划 · A bilingual, offline-ready field atlas for Iceland",
+  "engines": {"node": ">=20"},
+  "license": "MIT",
+  "devDependencies": {"playwright-core": "1.56.1"},
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "check:data": "node scripts/check-data.mjs",
+    "test": "node --test scripts/weather-data.test.cjs scripts/weather-plan.test.cjs ledger/tests/core.test.cjs",
+    "check": "npm run check:data && npm test && npm run build && node scripts/check-release-privacy.mjs",
+    "check:browser": "node scripts/check-browser.mjs"
+  }
+}

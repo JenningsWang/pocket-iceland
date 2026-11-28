@@ -1,0 +1,116 @@
+/* Catalogue and walking views use local system fonts. */
+.ex-top a,.ex-top button {font:600 13px var(--font);text-decoration:none;color:#325850;white-space:nowrap}
+#explore-dialog {width:100%;height:100dvh;max-height:100dvh;margin:0;padding:0;background:#fafbf6;color:#183c3b;overflow-y:auto;overscroll-behavior:contain}
+.ex-public body {overflow:hidden}
+#explore-dialog * {box-sizing:border-box}
+#explore-dialog a {color:#116968;text-underline-offset:3px}
+#explore-dialog :is(button,input,textarea,select) {font:inherit}
+#explore-dialog button,#explore-dialog select {cursor:pointer}
+#explore-dialog :is(a,button,input,select,textarea):focus-visible {outline:3px solid #397f9a;outline-offset:3px}
+.ex-top {position:sticky;top:0;z-index:1100;background:#fafbf6;display:flex;justify-content:space-between;align-items:stretch;gap:8px;border-bottom:1px solid #c8d4ca;padding:0 clamp(12px,3vw,42px)}
+.ex-top>div,.ex-top nav,.ex-actions,.ex-switch {display:flex;align-items:center;gap:8px;flex-wrap:wrap}
+.ex-top nav {gap:14px}
+#explore-dialog .ex-top nav a {display:flex;align-items:center;min-height:48px;color:#536c62;border-bottom:3px solid transparent}
+#explore-dialog .ex-top nav [aria-current] {border-color:#11766d;color:#124e46}
+.ex-top button {padding:6px 9px;border:1px solid #cfdbcf;border-radius:5px;background:white}
+#explore-body {padding:26px clamp(14px,3vw,42px) 42px;font-size:14px;line-height:1.55;overflow-wrap:anywhere}
+#explore-body:focus {outline:none}
+#explore-body h2,#explore-body h3,#explore-body h4 {color:#163e3b;line-height:1.2;margin:0 0 12px}
+#explore-body h2 {font-size:clamp(27px,3vw,42px);letter-spacing:-.055em}
+#explore-body h3 {font-size:20px;margin:22px 0 9px}
+#explore-body p {margin:7px 0 13px}
+#explore-body small {color:#52695e}
+.ex-page-head {display:flex;justify-content:space-between;align-items:center;gap:14px;flex-wrap:wrap;margin:4px 0 18px}
+.ex-page-head p {max-width:68ch;color:#51665a}
+.ex-collections {display:flex;align-items:center;flex-wrap:wrap;gap:8px 18px;margin:10px 0 16px;padding:11px 14px;border-left:3px solid #638a71;background:#edf1e8}
+.ex-collections strong,.ex-collections a {font-size:14px}
+.ex-back {display:inline-block;margin-bottom:20px}
+.ex-actions:empty {display:none}
+.ex-actions {margin:10px 0}
+#explore-body :is(.ex-actions a,.ex-actions button,.ex-results-bar button,.ex-switch a,.ex-save,.ex-form button,.ex-walk-stops button,.ex-route-list a.ex-button) {display:inline-flex;align-items:center;justify-content:center;min-height:36px;padding:6px 12px;background:#fff;border:1px solid #becfc2;border-radius:7px;text-decoration:none;color:#285b50;font-weight:600}
+#explore-body :is(.ex-switch [aria-current],.ex-actions [aria-current],.ex-save[aria-pressed=true],.ex-walk-stops [aria-pressed=true]) {background:#e0f1df;color:#165a43;border-color:#79aa8a}
+#explore-body button:disabled {opacity:.5;cursor:default}
+.ex-seasons {display:flex;gap:6px;align-items:center;flex-wrap:wrap;margin:10px 0 14px}
+#explore-body .ex-seasons a {text-decoration:none;color:#34584f;background:#eef2e9;border:1px solid #d4dfce;padding:7px 12px;border-radius:20px;font-weight:650}
+#explore-body .ex-seasons [aria-current] {color:white;background:#225a50;border-color:#225a50}
+.ex-filters {background:#eef2ea;border:1px solid #d7e1d3;border-radius:10px;display:grid;grid-template-columns:minmax(175px,1.6fr) repeat(auto-fit,minmax(125px,1fr));gap:12px;padding:13px}
+.ex-filters label,.ex-form>label,.ex-form .ex-field {display:grid;gap:4px;color:#385949;font-size:13px;font-weight:600}
+.ex-filters :is(input,select),.ex-sort select,.ex-form :is(input:not([type=checkbox]),textarea,select) {min-width:0;width:100%;min-height:40px;border:1px solid #acbdad;border-radius:5px;background:white;color:#163c37;padding:7px 9px}
+.ex-results-bar {display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin:18px 0 12px}
+.ex-results-bar strong {font-size:18px;margin-right:auto}
+.ex-sort {display:flex;gap:4px;align-items:center;color:#52695b;font-size:13px}
+.ex-sort select {min-height:35px;width:auto}
+.ex-table {width:100%;background:white;border-spacing:0;border-collapse:collapse;line-height:1.35}
+.ex-table th,.ex-table td {padding:10px 8px;border-bottom:1px solid #dfe5de;text-align:left;vertical-align:middle}
+.ex-table thead th {background:#e9eee6;color:#36594b;font-size:12px;font-weight:650}
+.ex-table tbody tr:hover {background:#f2f7eb}
+.ex-table th[scope=row] {width:26%;font-weight:650}
+.ex-table small {font-size:12px;display:block;margin-top:4px}
+.ex-table small:empty {display:none}
+#explore-body .ex-place-name {font-weight:700;color:#174c45;text-decoration:none}
+#explore-body .ex-place-name:hover {text-decoration:underline}
+.ex-status {display:inline-block;font-size:12px;font-weight:600;border-radius:5px;padding:3px 6px;background:#eee;color:#414d47;line-height:1.4}
+.ex-usual {background:#e3f1df;color:#285b35}
+.ex-conditional {background:#fff0d5;color:#74501a}
+.ex-guided {background:#e4e8fa;color:#414680}
+.ex-closed {background:#f5dfd9;color:#7c3f32}
+.ex-unknown {background:#edf0ed;color:#59635d}
+.ex-map-note {font-size:13px;color:#526656;margin:7px 0}
+#ex-map {height:clamp(340px,55vh,600px);background:#d9e9e9;border:1px solid #b5cec6;border-radius:10px;z-index:0}
+#ex-map .ex-pin {display:grid;place-items:center;color:white;background:#216a62;border:2px solid white;border-radius:50%;box-shadow:0 1px 4px #21443e88;font:700 12px var(--font)}
+.ex-empty {padding:28px;background:white;border:1px solid #d4ddce}
+.ex-detail {display:grid;grid-template-columns:minmax(0,1.55fr) minmax(255px,.8fr);gap:clamp(16px,4vw,56px);align-items:start}
+.ex-lead {font-size:17px;color:#2d4c42}
+.ex-detail blockquote {margin:12px 0;padding:10px 14px;border-left:3px solid #6c9878;background:#edf3e7}
+.ex-detail blockquote footer {margin-top:5px;font-size:13px}
+.ex-season-notes,.ex-route {padding:16px 18px;border:1px solid #cedbcc;border-radius:10px;background:#f0f4ea}
+#explore-body .ex-season-notes h3 {margin-top:0}
+.ex-season-notes section {border-top:1px solid #d8e2d1;padding:8px 0}
+.ex-season-notes section strong {margin-right:4px}
+.ex-season-notes :is(p,a) {font-size:13px}
+.ex-sources {padding-inline-start:18px}
+.ex-sources li {margin:6px 0}
+.ex-route-list {display:grid;grid-template-columns:repeat(auto-fit,minmax(min(245px,100%),1fr));gap:14px;margin:18px 0}
+.ex-walk-stops {padding-left:26px}
+.ex-walk-stops>li {padding:12px 8px;border-bottom:1px solid #d6e0d4}
+.ex-walk-stops>li::marker {font-weight:bold;color:#347666}
+.ex-route summary {cursor:pointer;font-weight:650;color:#275a4e}
+.ex-route dd {margin:0 0 8px}
+.ex-form {max-width:780px;display:grid;gap:14px}
+.ex-form fieldset {border:1px solid #c5d4c3;border-radius:7px;padding:12px}
+.ex-form legend {font-weight:bold}
+.ex-form fieldset label {display:inline-block;margin:2px 12px 2px 0}
+.ex-form textarea {min-height:74px}
+.ex-form button[type=submit] {justify-self:start}
+#explore-feedback:not(:empty) {position:sticky;bottom:12px;z-index:1150;width:fit-content;max-width:90%;margin:-48px auto 10px;padding:9px 14px;background:#1b4b45;color:white;border-radius:7px}
+@media(max-width:760px) {
+  #explore-dialog {width:100%;height:100dvh;border:0;border-radius:0;margin:0}
+  #explore-body {padding:18px 12px 30px}
+  .ex-top {padding:0 9px}
+  .ex-top nav,.ex-top>div {gap:6px}
+  .ex-top a,.ex-top button {font-size:12px}
+  .ex-filters {grid-template-columns:repeat(2,minmax(0,1fr));gap:8px}
+  .ex-search {grid-column:1/-1}
+  .ex-table,.ex-table tbody {display:block;background:transparent}
+  .ex-table thead {position:absolute;clip-path:inset(50%);height:1px;width:1px;overflow:hidden}
+  .ex-table tr {position:relative;display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px;background:white;border:1px solid #d8e1d6;border-radius:8px;padding:11px;margin:0 0 8px}
+  .ex-table th[scope=row],.ex-table .ex-region {width:100%;grid-column:1/-1;padding-right:38px}
+  .ex-table .ex-region {font-size:12px;color:#5d7065}
+  .ex-region small {display:inline;margin-left:6px}
+  .ex-table td,.ex-table th {padding:0;border:0}
+  .ex-table .ex-star-cell {position:absolute;right:9px;top:9px}
+  .ex-season-cell::before {display:block;content:attr(data-season-label);font-size:11px;color:#526456;margin:3px 0}
+  .ex-status {font-size:11px}
+  .ex-results-bar {gap:6px}
+  .ex-results-bar strong {font-size:15px}
+  .ex-detail {grid-template-columns:1fr}
+  .ex-seasons {gap:4px}
+  #explore-body .ex-seasons a {font-size:13px;padding:6px 9px}
+  .ex-filters input,.ex-form input,.ex-form textarea {font-size:16px!important}
+}
+@media print {
+  .ex-public #explore-dialog {display:block!important;position:static;width:auto;height:auto;max-height:none;overflow:visible}
+  .ex-public #explore-body {padding:0}
+  .ex-public :is(.ex-top,.ex-back,.ex-filters,.ex-seasons,.ex-actions,.ex-switch,.ex-sort,.ex-star-cell,.ex-collections,button) {display:none!important}
+  .ex-public .ex-table tr,.ex-public .ex-walk-stops>li,.ex-public .ex-season-notes section {break-inside:avoid}
+}
